@@ -51,3 +51,14 @@ Une fois l'installateur de Windows démarré :
 Editer à nouveau le fichier de configuration de la VM Quickemu (`windows-10-French.conf`) en commentant la ligne `fixed_iso="windows-10-French/windows-10.iso"` et en décommentant la ligne `fixed_iso="windows-10-French/virtio-win.iso"` pour que l'image CD VirtIO soit montée au prochain démarrage de Windows.  
 
 Enfin, démarrer la VM Windows normalement, puis installer tous les pilotes VirtIO depuis le CD, ainsi que les services SPICE.
+
+## Montage automatique du dossier partagé dans un système invité Linux
+
+Rajouter les lignes suivantes à `/etc/fstab`.
+Il faut au préalable adapter le nom du système de fichiers ainsi que le point de montage.
+Ces paramètres sont donnés par Quickemu au lancement de la machine (ligne `9P:`), les adapter en conséquence en cas de changements.
+
+```
+# <file system> <mount point>   <type>  <options>                                               <dump>  <pass>
+Public       /media/sf_plan9 9p      trans=virtio,version=9p2000.L,msize=104857600,auto      0       0
+```
