@@ -1,0 +1,5 @@
+## Répartition puissance compteur Enedis
+
+La puissance appelée par phase ne peut pas dépasser 1/3 de la puissance maximale souscrite.
+
+Par exemple, pour 9KVA souscrits, la puissance par phase ne doit pas dépasser 3KVA.
