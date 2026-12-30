@@ -33,3 +33,7 @@ Informations supplémentaires :
 * https://resources.altium.com/p/routing-requirements-usb-20-2-layer-pcb
 * https://www.digikey.fr/en/maker/projects/how-to-route-differential-pairs-in-kicad-for-usb/45b99011f5d34879ae1831dce1f13e93
 * Voir https://www.proto-electronics.com/fr/blog/bien-choisir-le-mat%C3%A9riau-di%C3%A9lectrique-de-votre-circuit-imprim%C3%A9 pour des explications sur Dk, Tg etc.
+
+## Routage USB 2.0 et USB 3.0
+
+Voir le document https://www.ti.com/lit/ug/sllu149e/sllu149e.pdf?ts=1681656553396.
